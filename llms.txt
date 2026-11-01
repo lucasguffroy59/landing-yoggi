@@ -36,13 +36,14 @@
 
 ## Platforms
 
-- iOS (Apple App Store): https://apps.apple.com/app/yoggi-safe-ai-kids-chat/id6785544354
-- Android (Google Play): https://play.google.com/store/apps/details?id=com.yoggi.app
+- [iOS (Apple App Store)](https://apps.apple.com/app/yoggi-safe-ai-kids-chat/id6785544354)
+- [Android (Google Play)](https://play.google.com/store/apps/details?id=com.yoggi.app)
 
 ## Pricing
 
 - Free tier: 30 AI messages for life, at most 15 per day, plus a parent-configurable daily limit (10–100 messages/day); also 5 drawings, 5 photos, 2 minutes of voice call, 1 bedtime story (up to 5 minutes) and 2 Guess the Word games for life
 - Premium subscription: removes the free message cap, and raises the daily limits on voice calls, images, photos, games and bedtime stories; the parent's daily message limit still applies
+- US Premium prices: iOS $3.99/week, $6.99/month, $59.99/year; Android $3.39/week, $7.49/month, $69.99/year. Prices may vary by country
 - Voice calls: 2 cumulative minutes for life on the free tier, 10 minutes per day on premium (separate quota from text messages)
 - AI images: 5 images for life on the free tier, 15 per day on premium (separate quota; only successful generations count)
 - Bedtime stories: 1 story for life on the free tier (up to 5 minutes), 1 per day on premium (up to 15 minutes), separate from the other quotas
@@ -62,6 +63,7 @@
 ## Privacy
 
 - No ads, no commercial use of children's conversations
+- Conversations are not used to train AI models
 - The child has no account of their own; a parent account is optional (every feature works without one) and is only needed to receive emails (safety alerts, weekly recap) and to keep creations when changing phones
 - The child's first name is never shared with AI partners (OpenAI, Google)
 - Available on the Apple App Store and Google Play Store
@@ -74,22 +76,26 @@
 
 ## Comparisons and keyword pages
 
-- https://yoggichat.app/ai-for-kids.html
-- https://yoggichat.app/safe-ai-for-children.html
-- https://yoggichat.app/trust-and-safety.html
-- https://yoggichat.app/free-ai-for-kids.html
-- https://yoggichat.app/yoggi-vs-chatgpt.html
-- https://yoggichat.app/yoggi-vs-character-ai.html
-- https://yoggichat.app/yoggi-vs-gemini.html
-- https://yoggichat.app/ai-voice-call-for-kids.html
-- https://yoggichat.app/ai-image-generator-for-kids.html
-- https://yoggichat.app/ai-learning-mode-for-kids.html
-- https://yoggichat.app/ai-bedtime-stories-for-kids.html
+- [AI for Kids](https://yoggichat.app/ai-for-kids.html)
+- [Safe AI for Children](https://yoggichat.app/safe-ai-for-children.html)
+- [Trust & Safety](https://yoggichat.app/trust-and-safety.html)
+- [Free AI for Kids](https://yoggichat.app/free-ai-for-kids.html)
+- [Yoggi vs ChatGPT](https://yoggichat.app/yoggi-vs-chatgpt.html)
+- [Yoggi vs Character.AI](https://yoggichat.app/yoggi-vs-character-ai.html)
+- [Yoggi vs Gemini](https://yoggichat.app/yoggi-vs-gemini.html)
+- [AI Voice Call for Kids](https://yoggichat.app/ai-voice-call-for-kids.html)
+- [AI Image Generator for Kids](https://yoggichat.app/ai-image-generator-for-kids.html)
+- [AI Learning Mode for Kids](https://yoggichat.app/ai-learning-mode-for-kids.html)
+- [AI Bedtime Stories for Kids](https://yoggichat.app/ai-bedtime-stories-for-kids.html)
 
 ## Extended reference
 
-For a full, detailed reference (pricing structure, safety mechanism internals, compliance, comparisons, FAQ), see https://yoggichat.app/llms-full.txt
+For a full, detailed reference (pricing structure, safety mechanism internals, compliance, comparisons, FAQ), see [the full reference](https://yoggichat.app/llms-full.txt)
 
 ## Contact
 
-- Website: https://yoggichat.app
+- [Website](https://yoggichat.app)
+- Email: lucas@yoggichat.app
+- [About](https://yoggichat.app/about.html)
+- [Support](https://privacy.yoggichat.app/support.html)
+- [Privacy Policy](https://privacy.yoggichat.app/index.html)

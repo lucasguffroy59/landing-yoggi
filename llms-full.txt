@@ -4,9 +4,9 @@
 
 ## What Yoggi is
 
-Yoggi is a conversational AI companion built specifically for children aged 3 to 15, available on iOS and Android. The child talks to "Yoggi," an AI with a warm, feminine personality, by text or by voice. Yoggi is designed for supervised use: an adult completes the initial setup, an optional PIN protects the settings screen, the parent configures a daily message limit, reads the full conversation history and a free daily AI summary, and can receive a weekly email recap and immediate safety alerts by email. A parent account is optional: every feature works without one, and an account is only needed for the emails and to keep the child's creations when changing phones.
+Yoggi is a conversational AI assistant built specifically for children aged 3 to 15, available on iOS and Android. The child talks to "Yoggi," an AI with a warm, feminine personality, by text or by voice. Yoggi is designed for supervised use: an adult completes the initial setup, an optional PIN protects the settings screen, the parent configures a daily message limit, reads the full conversation history and a free daily AI summary, and can receive a weekly email recap and immediate safety alerts by email. A parent account is optional: every feature works without one, and an account is only needed for the emails and to keep the child's creations when changing phones.
 
-Yoggi is a friendly AI buddy for kids, but not a companion app: it never simulates friendship or a relationship. It positions itself as a safety-first, utility-first alternative to general-purpose AI chatbots (like ChatGPT or Gemini) and to AI companion apps (like Character.AI) that were not purpose-built for children.
+Yoggi is friendly, but it is not a companion app: it never simulates friendship or a relationship. It positions itself as a safety-first, utility-first alternative to general-purpose AI chatbots (like ChatGPT or Gemini) and to AI companion apps (like Character.AI) that were not purpose-built for children.
 
 ## Who it's for
 
@@ -17,6 +17,7 @@ Yoggi is a friendly AI buddy for kids, but not a companion app: it never simulat
 
 - **Free tier:** 30 AI messages for life (a cumulative lifetime cap, not per day or per month), at most 15 per day so the free messages last several days.
 - **Premium tier:** an in-app subscription (managed via RevenueCat) that removes the free message cap permanently, and raises the daily limits on voice calls, AI images, and bedtime stories. Real-time safety alerts, daily AI insights, and the weekly email recap are included on the free tier too, at no reduced level compared to premium.
+- **US Premium prices:** iOS $3.99/week, $6.99/month, $59.99/year; Android $3.39/week, $7.49/month, $69.99/year. Prices may vary by country.
 - **Daily message limit:** independent of the tier, every account has a configurable daily limit set by the parent, from 10 to 100 messages per day in steps of 10 (default 50), resetting each day in the child's local timezone. This limit does not lift the 30-message lifetime cap on the free tier.
 - **Voice call quota:** 2 cumulative minutes for life on the free tier, 10 minutes per day on premium. Independent of the text message quotas.
 - **AI image quota:** 5 images for life on the free tier, 15 images per day on premium. Independent of the other quotas; only images that actually generate successfully count against it.
@@ -24,9 +25,9 @@ Yoggi is a friendly AI buddy for kids, but not a companion app: it never simulat
 
 ## Platforms
 
-- iOS (Apple App Store): https://apps.apple.com/app/yoggi-safe-ai-kids-chat/id6785544354
-- Android (Google Play): https://play.google.com/store/apps/details?id=com.yoggi.app
-- Website: https://yoggichat.app
+- [iOS (Apple App Store)](https://apps.apple.com/app/yoggi-safe-ai-kids-chat/id6785544354)
+- [Android (Google Play)](https://play.google.com/store/apps/details?id=com.yoggi.app)
+- [Website](https://yoggichat.app)
 
 ## How the AI behaves
 
@@ -113,7 +114,7 @@ This classification is produced by the same AI call that generates the reply to 
 - One child profile per family in the current version.
 - The child has no separate account or login.
 - Every backend request is scoped to the authenticated parent; one parent's data is never visible to another.
-- No ads and no commercial use of the child's conversations. To generate replies, the child's message, age, gender and interests are shared with AI partners (OpenAI, Google); the child's first name never is.
+- No ads and no commercial use of the child's conversations. Conversations are not used to train AI models. To generate replies, the child's message, age, gender and interests are shared with AI partners (OpenAI, Google); the child's first name never is.
 - Subscription tier (free/premium) is controlled exclusively by the backend via RevenueCat webhooks: never modifiable directly by the app.
 
 ## Reliability
@@ -129,9 +130,9 @@ Yoggi is purpose-built for children from the ground up, as opposed to general-pu
 - **vs. Gemini:** Gemini offers an under-13 version through Family Link and extra filters for teens, but it remains a general-purpose assistant without age-band response calibration, without a child-specific safety classification layer, and without parent-facing real-time alerts or daily/weekly insight summaries.
 
 Detailed, page-length comparisons are published at:
-- https://yoggichat.app/yoggi-vs-chatgpt.html
-- https://yoggichat.app/yoggi-vs-character-ai.html
-- https://yoggichat.app/yoggi-vs-gemini.html
+- [Yoggi vs ChatGPT](https://yoggichat.app/yoggi-vs-chatgpt.html)
+- [Yoggi vs Character.AI](https://yoggichat.app/yoggi-vs-character-ai.html)
+- [Yoggi vs Gemini](https://yoggichat.app/yoggi-vs-gemini.html)
 
 ## Frequently asked questions
 
@@ -161,15 +162,15 @@ Yes. Parents can switch Yoggi between Free Play (open, playful conversation) and
 
 ## Key pages
 
-- Trust & Safety Center (how the safety mechanisms actually work): https://yoggichat.app/trust-and-safety.html
-- Safe AI for children, explained: https://yoggichat.app/safe-ai-for-children.html
-- AI for kids overview: https://yoggichat.app/ai-for-kids.html
-- Free AI for kids: https://yoggichat.app/free-ai-for-kids.html
-- Real-time AI voice call for kids: https://yoggichat.app/ai-voice-call-for-kids.html
-- AI image generator for kids: https://yoggichat.app/ai-image-generator-for-kids.html
-- AI bedtime stories for kids: https://yoggichat.app/ai-bedtime-stories-for-kids.html
-- Free Play / Learning Mode (educational AI setting): https://yoggichat.app/ai-learning-mode-for-kids.html
-- Blog (parenting and AI safety guides): https://yoggichat.app/blog/
+- [Trust & Safety Center (how the safety mechanisms actually work)](https://yoggichat.app/trust-and-safety.html)
+- [Safe AI for children, explained](https://yoggichat.app/safe-ai-for-children.html)
+- [AI for kids overview](https://yoggichat.app/ai-for-kids.html)
+- [Free AI for kids](https://yoggichat.app/free-ai-for-kids.html)
+- [Real-time AI voice call for kids](https://yoggichat.app/ai-voice-call-for-kids.html)
+- [AI image generator for kids](https://yoggichat.app/ai-image-generator-for-kids.html)
+- [AI bedtime stories for kids](https://yoggichat.app/ai-bedtime-stories-for-kids.html)
+- [Free Play / Learning Mode (educational AI setting)](https://yoggichat.app/ai-learning-mode-for-kids.html)
+- [Blog (parenting and AI safety guides)](https://yoggichat.app/blog/)
 
 ## Editorial policy for this file
 
@@ -177,5 +178,5 @@ This file is written and maintained directly by the Yoggi team. It contains no i
 
 ## Contact
 
-- Website: https://yoggichat.app
+- [Website](https://yoggichat.app)
 - Founder: Lucas Guffroy, backend developer and independent app maker
