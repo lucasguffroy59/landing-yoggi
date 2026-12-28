@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /get
 
 Sitemap: https://yoggichat.app/sitemap.xml

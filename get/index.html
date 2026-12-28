@@ -4,7 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Get Yoggi</title>
+  <title>Yoggi</title>
+
+  <!-- Aperçu du lien dans les messageries. Volontairement sans phrase : le lien est le même pour
+       toutes les langues de l'app. -->
+  <meta property="og:title" content="Yoggi">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yoggichat.app/get/">
+  <meta property="og:image" content="https://yoggichat.app/get/share-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JP6QS5YX0E"></script>
@@ -17,14 +27,24 @@
 
   <!-- Smart link : redirige au tap, sur le device du destinataire, vers le store adapté à SA
        plateforme (peu importe qui a envoyé le lien). Event dédié "share_redirect_store_click"
-       pour distinguer ce trafic (partage d'image depuis l'app) du tracking landing habituel :
-       pas de conversion Ads ici, ce n'est pas du trafic publicitaire. -->
+       pour distinguer ce trafic (partage depuis l'app) du tracking landing habituel : pas de
+       conversion Ads ici, ce n'est pas du trafic publicitaire. "?c=" dit ce qui a été partagé
+       (cf. app-ai-for-kids/lib/share.ts) ; absent des liens envoyés par les versions de l'app
+       antérieures. -->
   <script>
   (function () {
     var BACKEND_EVENTS_URL = "https://yoggi-backend.up.railway.app/api/analytics/events";
     var LANDING_ANALYTICS_TOKEN = "d9ed57ddfdcea52954c96539f32a6a3edf36b05ce35b140b";
-    var APP_STORE_URL = "https://apps.apple.com/app/yoggi-safe-ai-kids-chat/id6785544354";
+    // Campagne "Shared content from the app" d'App Store Connect. Une seule pour les dessins et les
+    // chansons : Apple n'affiche une campagne qu'à partir de quelques téléchargements.
+    var APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6785544354?pt=128218025&ct=Shared%20content%20from%20the%20app&mt=8";
     var PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.yoggi.app";
+    var SHARED_CONTENTS = ["drawing", "song"];
+
+    var requestedContent = new URLSearchParams(window.location.search).get("c");
+    var content = SHARED_CONTENTS.indexOf(requestedContent) !== -1 ? requestedContent : "unknown";
+    // Installations venues d'un partage, visibles dans la Play Console (acquisition, par campagne).
+    var playReferrer = "utm_source=yoggi_app&utm_medium=share&utm_campaign=share_" + content;
 
     function getAnonymousId() {
       var key = "yoggi_anonymous_id";
@@ -59,13 +79,13 @@
     var isAndroid = /Android/i.test(ua);
 
     if (isIOS) {
-      sendBackendEvent("share_redirect_store_click", { platform: "ios" });
-      if (typeof gtag === "function") gtag("event", "share_redirect_store_click", { platform: "ios" });
+      sendBackendEvent("share_redirect_store_click", { platform: "ios", content: content });
+      if (typeof gtag === "function") gtag("event", "share_redirect_store_click", { platform: "ios", content: content });
       window.location.replace(APP_STORE_URL);
     } else if (isAndroid) {
-      sendBackendEvent("share_redirect_store_click", { platform: "android" });
-      if (typeof gtag === "function") gtag("event", "share_redirect_store_click", { platform: "android" });
-      window.location.replace(PLAY_STORE_URL);
+      sendBackendEvent("share_redirect_store_click", { platform: "android", content: content });
+      if (typeof gtag === "function") gtag("event", "share_redirect_store_click", { platform: "android", content: content });
+      window.location.replace(PLAY_STORE_URL + "&referrer=" + encodeURIComponent(playReferrer));
     }
     // Sinon (desktop) : pas de store pertinent, on laisse la page de repli ci-dessous s'afficher.
   })();
