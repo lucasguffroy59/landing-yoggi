@@ -33,7 +33,7 @@ Yoggi is friendly, but it is not a companion app: it never simulates friendship 
 
 - **Personality:** "Yoggi," a warm, feminine-presenting AI. If a child asks whether Yoggi is an AI, it answers honestly.
 - **Age adaptation:** answers are calibrated by age band: short, very simple answers for younger children, progressively longer and more developed answers for older ones. Vocabulary, sentence length, and tone all shift automatically based on the child's profile.
-- **Language:** every response is generated in the language the parent configured, out of 19 supported languages: English, French, German, Spanish, Portuguese (Portugal and Brazil), Italian, Dutch, Polish, Turkish, Ukrainian, Vietnamese, Japanese, Korean, Chinese (Simplified and Traditional), Hindi, Russian, and Indonesian. The app also auto-detects the device's system language during setup.
+- **Language:** every response is generated in the language the parent configured, out of 41 supported languages: English, Spanish, French, German, Italian, Portuguese (Portugal and Brazil), Dutch, Polish, Ukrainian, Russian, Czech, Slovak, Hungarian, Romanian, Bulgarian, Croatian, Serbian, Slovenian, Greek, Turkish, Swedish, Danish, Norwegian, Finnish, Estonian, Latvian, Lithuanian, Arabic, Hebrew, Hindi, Bengali, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese, Indonesian, Malay, and Swahili. The app also auto-detects the device's system language during setup.
 - **Safety rules:** built into the model's core instructions for every response: no violence, sexual content, drug references, or other age-inappropriate topics. Yoggi refuses gently and redirects the conversation rather than returning a blunt rejection.
 - **Personalization without compromising safety:** parents can set a child's favorite topics (interests) to give the AI conversation starters, and can flag family-specific sensitive topics (grief, separation, illness, and others) so the AI treats them with extra care if the child brings them up. Neither setting ever overrides the baseline safety rules, and Yoggi never introduces a sensitive topic on its own.
 - **Memory:** the AI has full context of the current day's conversation (a "session" is one conversation per child per calendar day), but no memory beyond that day: context resets at midnight in the child's timezone.
@@ -57,7 +57,7 @@ In addition to voice input inside text chat, Yoggi has a dedicated real-time voi
 When a child expresses the wish to see something (asking Yoggi to show or draw it, or "what does that look like?"), Yoggi can generate an image inside the conversation.
 
 - **How it works:** the conversational AI detects the intent and produces a scene description in the same call that generates its text reply (no added latency); the backend then generates the image via a dedicated image model, with automatic fallback to a backup provider if needed.
-- **Style and safety, three layers deep:** the scene description is always wrapped in a fixed server-side template enforcing a cute, age-appropriate cartoon style with explicit safety instructions (nothing scary, no text in the image, no realistic people, no copyrighted characters) on top of the image provider's own built-in safety filters, on top of the chat's own system prompt that only allows child-appropriate scenes in the first place.
+- **Style and safety, three layers deep:** the scene description is always wrapped in a fixed server-side template that sets the style by age and adds explicit safety instructions (nothing scary, no text in the image, no famous characters, no celebrities) on top of the image provider's own built-in safety filters, on top of the chat's own system prompt that only allows child-appropriate scenes in the first place. Before age 8, every drawing is a cute cartoon. From age 8, the child can ask for other styles (manga, watercolor, pixel art and others). Before age 11, people are never drawn realistically.
 - **Quota:** separate from text messages and voice minutes: 5 images for life on the free tier, 15 images per day on premium. Only images that are actually generated count; a failed attempt does not use up the quota.
 - **At the limit:** Yoggi explains it herself, gently, in-character, without ever mentioning a subscription or a technical limit, and never promises a drawing she can't deliver.
 - **On failure:** if generation fails (provider safety filter, outage), the image card shows a soft message ("my drawing didn't work, let's try again") instead of the image.
@@ -114,7 +114,7 @@ This classification is produced by the same AI call that generates the reply to 
 - One child profile per family in the current version.
 - The child has no separate account or login.
 - Every backend request is scoped to the authenticated parent; one parent's data is never visible to another.
-- No ads and no commercial use of the child's conversations. Conversations are not used to train AI models. To generate replies, the child's message, age, gender and interests are shared with AI partners (OpenAI, Google); the child's first name never is.
+- No ads and no commercial use of the child's conversations. Conversations are not used to train AI models. To generate replies, AI partners (Google, OpenAI) receive what the child says or shows, their age and gender, the topics the parent asked Yoggi to be careful with, and a short memory of past chats. The first name entered by the parent is never sent to them.
 - Subscription tier (free/premium) is controlled exclusively by the backend via RevenueCat webhooks: never modifiable directly by the app.
 
 ## Reliability
@@ -152,7 +152,7 @@ Yes. In the US, the free version includes up to 30 messages for life (at most 15
 Yes. Voice input and voice playback cover the full experience for children who cannot yet read or write. Yoggi also has a dedicated real-time voice call mode for a fully spoken, live conversation.
 
 **Can Yoggi draw pictures for my child?**
-Yes. When a child asks to see something, Yoggi can generate a cartoon-style image inside the chat, protected by three layers of safety (chat rules, a fixed style template, and the image provider's own filters).
+Yes. When a child asks to see something, Yoggi can draw it inside the chat, protected by three layers of safety (chat rules, a fixed template, and the image provider's own filters). Before age 8, every drawing is a cartoon; from age 8, other styles are possible; before age 11, people are never drawn realistically.
 
 **Can AI tell my child a bedtime story?**
 Yes. Yoggi can tell a full bedtime story out loud, from an idea the child describes or as a complete surprise, checked for age-appropriateness before it's generated, and always ending calmly. Playback continues with the screen off.

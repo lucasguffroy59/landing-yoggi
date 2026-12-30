@@ -15,7 +15,7 @@
 - Weekly email recap: an optional email combining the week's daily insights into one summary for the parent
 - Sensitive topics personalization: parents can flag family-specific sensitive topics (grief, separation, illness, etc.) from settings so the AI treats them with extra care if the child brings them up, without ever lowering baseline safety rules
 - Real-time voice call: a live, two-way voice conversation with Yoggi (no text on screen), separate from the text/voice-input chat. Reviewed for safety after the call like any conversation; the full transcript is visible to parents only, in the read-only history
-- AI image generation: when a child asks to see something, Yoggi can generate a cartoon-style image inside the chat, enforced through three layers of safety (chat safety rules, a fixed server-side style template, and the image provider's own filters)
+- AI image generation: when a child asks to see something, Yoggi can draw it inside the chat, with three layers of safety (chat safety rules, a fixed server-side template, and the image provider's own filters). Before age 8, every drawing is a cartoon; from age 8, other styles are possible; before age 11, people are never drawn realistically
 - AI bedtime stories: Yoggi tells a full bedtime story out loud, in the same voice used elsewhere in the app, either from an idea the child describes or as a complete surprise Yoggi invents. A short preparation step checks the idea is age-appropriate before any story is generated, and every story ends on a calm, positive note. Playback continues with the screen locked or off, with lock-screen controls
 - Free Play / Learning Mode: a parent-only setting choosing whether Yoggi leans toward open, playful conversation (Free Play) or always steers back toward reflection and discovery (Learning Mode). Applies to text chat and voice calls alike; never changes safety rules or age adaptation
 - Show Yoggi a photo: the child takes or picks a photo and Yoggi talks about it, or turns it into a drawing. Photos showing a real person are never sent to the image generator. Parents can turn the feature off
@@ -65,7 +65,7 @@
 - No ads, no commercial use of children's conversations
 - Conversations are not used to train AI models
 - The child has no account of their own; a parent account is optional (your child can use every feature without one) and is only needed to receive emails (safety alerts, weekly recap) and to keep creations when changing phones
-- The child's first name is never shared with AI partners (OpenAI, Google)
+- The first name entered by the parent is never sent to AI partners (Google, OpenAI)
 - Available on the Apple App Store and Google Play Store
 
 ## Age groups
