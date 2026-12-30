@@ -4,7 +4,7 @@
 
 ## What Yoggi is
 
-Yoggi is a conversational AI assistant built specifically for children aged 3 to 15, available on iOS and Android. The child talks to "Yoggi," an AI with a warm, feminine personality, by text or by voice. Yoggi is designed for supervised use: an adult completes the initial setup, an optional PIN protects the settings screen, the parent configures a daily message limit, reads the full conversation history and a free daily AI summary, and can receive a weekly email recap and immediate safety alerts by email. A parent account is optional: every feature works without one, and an account is only needed for the emails and to keep the child's creations when changing phones.
+Yoggi is a conversational AI assistant built specifically for children aged 3 to 15, available on iOS and Android. The child talks to "Yoggi," an AI with a warm, feminine personality, by text or by voice. Yoggi is designed for supervised use: an adult completes the initial setup, an optional PIN protects the settings screen, the parent configures a daily message limit, reads the full conversation history and a free daily AI summary, and can receive a weekly email recap and immediate safety alerts by email. A parent account is optional: your child can use every feature without one, and an account is only needed for the emails and to keep the child's creations when changing phones.
 
 Yoggi is friendly, but it is not a companion app: it never simulates friendship or a relationship. It positions itself as a safety-first, utility-first alternative to general-purpose AI chatbots (like ChatGPT or Gemini) and to AI companion apps (like Character.AI) that were not purpose-built for children.
 
@@ -15,9 +15,9 @@ Yoggi is friendly, but it is not a companion app: it never simulates friendship 
 
 ## Pricing
 
-- **Free tier:** 30 AI messages for life (a cumulative lifetime cap, not per day or per month), at most 15 per day so the free messages last several days.
+- **Free tier (US figures, here and in every free quota below; the free offer and prices vary by country):** 30 AI messages for life (a cumulative lifetime cap, not per day or per month), at most 15 per day so the free messages last several days.
 - **Premium tier:** an in-app subscription (managed via RevenueCat) that removes the free message cap permanently, and raises the daily limits on voice calls, AI images, and bedtime stories. Real-time safety alerts, daily AI insights, and the weekly email recap are included on the free tier too, at no reduced level compared to premium.
-- **US Premium prices:** iOS $3.99/week, $6.99/month, $59.99/year; Android $3.39/week, $7.49/month, $69.99/year. Prices may vary by country.
+- **US Premium prices:** iOS $3.99/week, $6.99/month, $59.99/year; Android $3.39/week, $6.49/month, $55.49/year. The free offer and prices vary by country.
 - **Daily message limit:** independent of the tier, every account has a configurable daily limit set by the parent, from 10 to 100 messages per day in steps of 10 (default 50), resetting each day in the child's local timezone. This limit does not lift the 30-message lifetime cap on the free tier.
 - **Voice call quota:** 2 cumulative minutes for life on the free tier, 10 minutes per day on premium. Independent of the text message quotas.
 - **AI image quota:** 5 images for life on the free tier, 15 images per day on premium. Independent of the other quotas; only images that actually generate successfully count against it.
@@ -143,10 +143,10 @@ Yes. Yoggi supports voice-first interaction for children who can't yet read or t
 No. Yoggi is designed to support parental supervision, not replace it. Every AI-generated alert or summary states clearly that it is AI-generated, is not a diagnosis, and is not a substitute for the parent's own judgment or for professional advice.
 
 **Is Yoggi free?**
-Yes, up to 30 messages for life (at most 15 per day). A premium subscription removes that lifetime cap and raises the daily limits on voice calls, images, and bedtime stories; the daily message limit, real-time safety alerts, daily AI insights, and the weekly recap are available on the free tier as well.
+Yes. In the US, the free version includes up to 30 messages for life (at most 15 per day). The free offer and prices vary by country. A premium subscription removes that lifetime cap and raises the daily limits on voice calls, images, and bedtime stories; the daily message limit, real-time safety alerts, daily AI insights, and the weekly recap are available on the free tier as well.
 
 **What languages does Yoggi support?**
-19 languages: English, French, German, Spanish, Portuguese (Portugal and Brazil), Italian, Dutch, Polish, Turkish, Ukrainian, Vietnamese, Japanese, Korean, Chinese (Simplified and Traditional), Hindi, Russian, and Indonesian.
+41 languages: English, Spanish, French, German, Italian, Portuguese (Portugal and Brazil), Dutch, Polish, Ukrainian, Russian, Czech, Slovak, Hungarian, Romanian, Bulgarian, Croatian, Serbian, Slovenian, Greek, Turkish, Swedish, Danish, Norwegian, Finnish, Estonian, Latvian, Lithuanian, Arabic, Hebrew, Hindi, Bengali, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese, Indonesian, Malay, and Swahili.
 
 **Does Yoggi work without reading or typing?**
 Yes. Voice input and voice playback cover the full experience for children who cannot yet read or write. Yoggi also has a dedicated real-time voice call mode for a fully spoken, live conversation.

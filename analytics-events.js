@@ -33,6 +33,37 @@
     return id;
   }
 
+  // Where the current visit comes from: referring site (host only, never the full URL), campaign and
+  // entry page. Kept for the whole tab session so a store click made on a later page still carries it.
+  function getVisitSource() {
+    var key = "yoggi_visit_source";
+    try {
+      var params = new URLSearchParams(location.search);
+      var referrer = document.referrer ? new URL(document.referrer).hostname : null;
+      var startsNewVisit = params.has("utm_source") || (referrer && referrer !== location.hostname);
+      var stored = sessionStorage.getItem(key);
+      if (stored && !startsNewVisit) return JSON.parse(stored);
+
+      var clean = function (value) {
+        return value ? value.slice(0, 100) : null;
+      };
+      var source = {
+        referrer: clean(referrer),
+        utmSource: clean(params.get("utm_source")),
+        utmMedium: clean(params.get("utm_medium")),
+        utmCampaign: clean(params.get("utm_campaign")),
+        landingPage: clean(location.pathname),
+      };
+      sessionStorage.setItem(key, JSON.stringify(source));
+      return source;
+    } catch (err) {
+      return {};
+    }
+  }
+
+  // Read on every page, including those without any event, so the entry page is never missed.
+  var visitSource = getVisitSource();
+
   function sendBackendEvent(eventName, properties) {
     try {
       fetch(BACKEND_EVENTS_URL, {
@@ -45,7 +76,7 @@
         body: JSON.stringify({
           anonymousId: getAnonymousId(),
           eventName: eventName,
-          properties: properties || {},
+          properties: Object.assign({}, visitSource, properties),
         }),
       }).catch(function () {});
     } catch (err) {}
@@ -65,7 +96,7 @@
 
     var firstVisitKey = "yoggi_landing_first_visit_sent";
     if (!localStorage.getItem(firstVisitKey)) {
-      sendBackendEvent("landing_first_visit", {});
+      sendBackendEvent("landing_first_visit");
       localStorage.setItem(firstVisitKey, "1");
     }
   });

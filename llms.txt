@@ -10,7 +10,7 @@
 - When a child attempts to access inappropriate content, Yoggi redirects with humor rather than a rejection message
 - Voice input and text-to-speech: children who cannot yet read or type can interact by speaking
 - Honest about being an AI: never pretends to be human; explains its nature in age-appropriate terms
-- Real-time safety alerts: every child message is analyzed as it's sent; a concerning conversation triggers an immediate email to the parent (capped at one alert per day, always disclosed as AI-generated, never a substitute for parental judgment or professional advice)
+- Real-time safety alerts: every child message is analyzed as it's sent; an urgent conversation (abuse, self-harm, immediate danger) triggers an immediate email to the parent if they have created a free parent account (capped at one alert per day, always disclosed as AI-generated, never a substitute for parental judgment or professional advice)
 - Daily AI insights: a nightly AI-generated summary of the previous day's conversation (mood, topics, engagement, points of attention), viewable in-app, free on every plan
 - Weekly email recap: an optional email combining the week's daily insights into one summary for the parent
 - Sensitive topics personalization: parents can flag family-specific sensitive topics (grief, separation, illness, etc.) from settings so the AI treats them with extra care if the child brings them up, without ever lowering baseline safety rules
@@ -29,7 +29,7 @@
 
 - Built for children from day one (ages 3–15), not an adult chatbot with a teen mode added later
 - Parents see everything: full conversation history (including voice call transcripts), a free daily AI summary of topics and mood, and an optional weekly email recap
-- Parents are told when it matters: a concerning message triggers an immediate email to the parent, and is badged in the history
+- Parents are told when it matters: an urgent message triggers an immediate email to the parent (with a free parent account), and every concerning conversation is badged in the history
 - Yoggi sends the child back to a trusted adult when a topic is bigger than a chat, and never presents itself as a friend replacing family or real friends
 - Parents stay in control: PIN-locked settings, daily message limit, each feature (voice calls, photos, bedtime stories, games) can be switched off
 - No ads, no outside links, no commercial use of conversations, no account required to start
@@ -41,9 +41,9 @@
 
 ## Pricing
 
-- Free tier: 30 AI messages for life, at most 15 per day, plus a parent-configurable daily limit (10–100 messages/day); also 5 drawings, 5 photos, 2 minutes of voice call, 1 bedtime story (up to 5 minutes) and 2 Guess the Word games for life
+- Free tier (US figures; the free offer and prices vary by country): 30 AI messages for life, at most 15 per day, plus a parent-configurable daily limit (10–100 messages/day); also 5 drawings, 5 photos, 2 minutes of voice call, 1 bedtime story (up to 5 minutes) and 2 Guess the Word games for life
 - Premium subscription: removes the free message cap, and raises the daily limits on voice calls, images, photos, games and bedtime stories; the parent's daily message limit still applies
-- US Premium prices: iOS $3.99/week, $6.99/month, $59.99/year; Android $3.39/week, $7.49/month, $69.99/year. Prices may vary by country
+- US Premium prices: iOS $3.99/week, $6.99/month, $59.99/year; Android $3.39/week, $6.49/month, $55.49/year. The free offer and prices vary by country
 - Voice calls: 2 cumulative minutes for life on the free tier, 10 minutes per day on premium (separate quota from text messages)
 - AI images: 5 images for life on the free tier, 15 per day on premium (separate quota; only successful generations count)
 - Bedtime stories: 1 story for life on the free tier (up to 5 minutes), 1 per day on premium (up to 15 minutes), separate from the other quotas
@@ -58,20 +58,20 @@
 
 ## Languages supported
 
-19 languages: English, French, German, Spanish, Portuguese (Portugal and Brazil), Italian, Dutch, Polish, Turkish, Ukrainian, Vietnamese, Japanese, Korean, Chinese (Simplified and Traditional), Hindi, Russian, and Indonesian
+41 languages: English, Spanish, French, German, Italian, Portuguese (Portugal and Brazil), Dutch, Polish, Ukrainian, Russian, Czech, Slovak, Hungarian, Romanian, Bulgarian, Croatian, Serbian, Slovenian, Greek, Turkish, Swedish, Danish, Norwegian, Finnish, Estonian, Latvian, Lithuanian, Arabic, Hebrew, Hindi, Bengali, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese, Indonesian, Malay, and Swahili
 
 ## Privacy
 
 - No ads, no commercial use of children's conversations
 - Conversations are not used to train AI models
-- The child has no account of their own; a parent account is optional (every feature works without one) and is only needed to receive emails (safety alerts, weekly recap) and to keep creations when changing phones
+- The child has no account of their own; a parent account is optional (your child can use every feature without one) and is only needed to receive emails (safety alerts, weekly recap) and to keep creations when changing phones
 - The child's first name is never shared with AI partners (OpenAI, Google)
 - Available on the Apple App Store and Google Play Store
 
 ## Age groups
 
 - Ages 3–7: at most 3 sentences per answer, very simple vocabulary, voice-first interface
-- Ages 8–11: up to 5 sentences, accessible language, homework help
+- Ages 8–11: up to 3 short sentences, accessible language, homework help
 - Ages 12–15: short answers in a natural teen tone, no forced enthusiasm, direct help with homework
 
 ## Comparisons and keyword pages
