@@ -17,6 +17,7 @@
 - Real-time voice call: a live, two-way voice conversation with Yoggi (no text on screen), separate from the text/voice-input chat. Reviewed for safety after the call like any conversation; the full transcript is visible to parents only, in the read-only history
 - AI image generation: when a child asks to see something, Yoggi can draw it inside the chat, with three layers of safety (chat safety rules, a fixed server-side template, and the image provider's own filters). Before age 8, every drawing is a cartoon; from age 8, other styles are possible; before age 11, people are never drawn realistically
 - AI bedtime stories: Yoggi tells a full bedtime story out loud, in the same voice used elsewhere in the app, either from an idea the child describes or as a complete surprise Yoggi invents. A short preparation step checks the idea is age-appropriate before any story is generated, and every story ends on a calm, positive note. Playback continues with the screen locked or off, with lock-screen controls
+- Songs: the child turns their own idea into a real song with music and singing, after a check that the request suits their age; songs stay in the child's own list and can be switched off by the parent
 - Free Play / Learning Mode: a parent-only setting choosing whether Yoggi leans toward open, playful conversation (Free Play) or always steers back toward reflection and discovery (Learning Mode). Applies to text chat and voice calls alike; never changes safety rules or age adaptation
 - Show Yoggi a photo: the child takes or picks a photo and Yoggi talks about it, or turns it into a drawing. Photos showing a real person are never sent to the image generator. Parents can turn the feature off
 - Interactive stories: Yoggi can tell choose-your-own-adventure stories where the child picks what happens next with one tap
@@ -41,20 +42,21 @@
 
 ## Pricing
 
-- Free tier (US figures; the free offer and prices vary by country): 30 AI messages for life, at most 15 per day, plus a parent-configurable daily limit (10–100 messages/day); also 5 drawings, 5 photos, 2 minutes of voice call, 1 bedtime story (up to 5 minutes) and 2 Guess the Word games for life
+- Free tier (US figures; the free offer and prices vary by country): 30 AI messages for life, at most 15 per day, which the parent can lower to 10 per day; also 5 drawings, 5 photos, 2 minutes of voice call, 1 bedtime story (up to 5 minutes), 1 short song and 2 Guess the Word games for life
 - Premium subscription: removes the free message cap, and raises the daily limits on voice calls, images, photos, games and bedtime stories; the parent's daily message limit still applies
 - US Premium prices: iOS $3.99/week, $6.99/month, $59.99/year; Android $3.39/week, $6.49/month, $55.49/year. The free offer and prices vary by country
 - Voice calls: 2 cumulative minutes for life on the free tier, 10 minutes per day on premium (separate quota from text messages)
 - AI images: 5 images for life on the free tier, 15 per day on premium (separate quota; only successful generations count)
+- Songs: 1 short song for life on the free tier; on premium, 1 long or 2 short songs per day, separate from the other quotas
 - Bedtime stories: 1 story for life on the free tier (up to 5 minutes), 1 per day on premium (up to 15 minutes), separate from the other quotas
 
 ## Parental controls
 
 - PIN-protected Parents' Corner
 - Full chat history readable by parents
-- Daily message limit (10–100 messages/day)
-- Each feature (voice calls, photos, bedtime stories, Guess the Word) can be switched off by the parent
-- One child profile per family, fully customizable (name, age, language, interests, sensitive topics)
+- Daily message limit (10–100 messages/day with a subscription, 15 at most on the free tier)
+- Each feature (voice calls, photos, bedtime stories, songs, Guess the Word) can be switched off by the parent
+- One child profile per family, fully customizable (name, age, language, sensitive topics)
 
 ## Languages supported
 

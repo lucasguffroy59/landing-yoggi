@@ -1,0 +1,113 @@
+/* Home page only. Same fonts and colors as style.css, used by every other page. */
+@font-face { font-family: Nunito; font-weight: 400; src: url(fonts/nunito-400.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Nunito; font-weight: 700; src: url(fonts/nunito-700.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: Nunito; font-weight: 900; src: url(fonts/nunito-900.woff2) format('woff2'); font-display: swap; }
+:root { --ink: #1e1a2b; --soft: #574f66; --orange: #ff6b35; --cream: #fff8ee; --teal: #0b6b64; --line: #ddd6cc; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 68px; }
+body { font: 400 1.125rem/1.6 Nunito, sans-serif; color: var(--ink); background: #fff; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--teal); text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.versus :focus-visible, footer :focus-visible { outline-color: #fff; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+section { padding: 96px 0; }
+h1, h2 { font-weight: 900; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 5.6vw, 4.25rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 20px; }
+h3 { font-size: 1.5rem; font-weight: 900; line-height: 1.2; margin-bottom: 10px; }
+.lead { font-size: 1.25rem; max-width: 40em; }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; }
+.stores img { height: 50px; width: auto; }
+
+.top { position: sticky; top: 0; z-index: 2; background: var(--orange); }
+.top .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 68px; }
+.top .stores img { height: 38px; }
+.logo { display: flex; align-items: center; gap: 8px; font-weight: 900; font-size: 1.5rem; color: var(--ink); text-decoration: none; }
+.logo img { background: #fff; border-radius: 50%; padding: 5px; }
+
+.phone { width: min(340px, 82vw); border: 10px solid var(--ink); border-radius: 54px; overflow: hidden; background: #fff; }
+.hero { background: var(--orange); padding: 48px 0 0; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; }
+.hero-text { padding: 56px 0 88px; }
+.hero-text p { font-size: 1.3rem; line-height: 1.5; max-width: 30em; margin: 24px 0 32px; }
+.hero-text .rating { font-size: 1.05rem; margin: 20px 0 0; }
+.hero-phone { justify-self: center; height: 610px; border-bottom: 0; border-radius: 54px 54px 0 0; }
+
+.row { display: grid; grid-template-columns: 1fr 1.25fr; gap: 72px; align-items: center; margin-top: 72px; }
+.row.flip .copy { order: 2; }
+.row.flip { grid-template-columns: 1.25fr 1fr; }
+.shot { background: var(--cream); border-radius: 24px; width: 100%; max-width: 560px; }
+.row.flip .shot { justify-self: start; }
+.mail { border: 1px solid var(--line); border-radius: 12px; background: #fff; max-width: 560px; }
+.mail figcaption { font-weight: 700; padding: 18px 24px; border-bottom: 1px solid var(--line); }
+.note { margin-top: 40px; color: var(--soft); font-size: 1rem; }
+
+.ages { background: var(--cream); }
+.ages dl { margin-top: 40px; }
+.ages dl div { display: grid; grid-template-columns: 180px 1fr; gap: 32px; padding: 28px 0; border-top: 2px solid var(--ink); }
+.ages dt { font-weight: 900; font-size: 1.75rem; line-height: 1.2; }
+.ages .after { margin-top: 32px; font-size: 1.125rem; max-width: 40em; }
+.ages dd { margin: 0; font-size: 1.25rem; max-width: 36em; }
+
+.play .wrap { display: grid; grid-template-columns: 1fr 1.4fr; gap: 72px; align-items: center; }
+.play ul { padding: 0; list-style: none; margin-bottom: 40px; font-size: 1.25rem; }
+.play p + p { margin-top: 14px; }
+.play li { padding: 9px 0; }
+
+.versus { background: var(--ink); color: #fff; }
+.versus p + p { margin-top: 10px; }
+.versus a { color: #ffb596; }
+table { width: 100%; border-collapse: collapse; margin: 40px 0 28px; text-align: left; }
+th, td { padding: 18px 20px 18px 0; vertical-align: top; border-bottom: 1px solid #4b455c; }
+thead th { font-weight: 900; font-size: 1.35rem; }
+tbody th { font-weight: 400; color: #cbc5d8; width: 28%; }
+tbody td:nth-child(2) { font-weight: 700; }
+
+.maker p + p { margin-top: 14px; }
+.maker p { max-width: 38em; }
+.price { background: var(--cream); }
+.price p { max-width: 40em; }
+.price p + p { margin-top: 14px; }
+.price .stores { margin-top: 28px; }
+
+details { border-top: 1px solid var(--line); max-width: 820px; }
+summary { padding: 18px 0; font-weight: 700; font-size: 1.2rem; cursor: pointer; }
+.faq-answer { padding: 0 0 24px 22px; max-width: 42em; color: var(--soft); }
+.more { padding-top: 0; }
+.more .wrap { display: grid; grid-template-columns: 1.5fr 1fr; gap: 72px; }
+.more h2 { font-size: 1.6rem; }
+.more p { margin-bottom: 18px; }
+.more p a, .more li a { font-weight: 700; }
+.more ul { list-style: none; padding: 0; }
+.more li { padding: 5px 0; }
+footer { background: var(--ink); color: #fff; padding: 36px 0; font-size: 1rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+footer a { color: #fff; }
+.sticky { display: none; }
+
+@media (max-width: 800px) {
+  section { padding: 64px 0; }
+  .top .stores { display: none; }
+  .hero { padding: 0; }
+  .hero .wrap, .row, .row.flip, .play .wrap, .more .wrap { grid-template-columns: 1fr; gap: 28px; }
+  .hero-text { padding: 20px 0 8px; }
+  .hero-text p { font-size: 1.15rem; margin: 16px 0 22px; }
+  .hero-text .rating { margin-top: 14px; font-size: 1rem; }
+  .hero-phone { height: 430px; }
+  .stores { gap: 10px; }
+  .stores img { height: 47px; }
+  .row { margin-top: 48px; }
+  .row.flip .copy { order: 0; }
+  .ages dl div { grid-template-columns: 1fr; gap: 6px; padding: 22px 0; }
+  .ages dd { font-size: 1.125rem; }
+  .play .phone { order: 2; justify-self: center; }
+  table { table-layout: fixed; }
+  thead td { width: 25%; }
+  th, td { padding: 14px 12px 14px 0; font-size: 1rem; }
+  footer { padding-bottom: 110px; }
+  .sticky.visible { display: block; position: fixed; inset: auto 0 0; background: #fff; border-top: 1px solid var(--line); padding: 10px 16px; z-index: 3; }
+  .sticky .stores { justify-content: center; flex-wrap: nowrap; }
+  .sticky .stores img { height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

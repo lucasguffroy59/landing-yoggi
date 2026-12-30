@@ -4,7 +4,7 @@
 
 ## What Yoggi is
 
-Yoggi is a conversational AI assistant built specifically for children aged 3 to 15, available on iOS and Android. The child talks to "Yoggi," an AI with a warm, feminine personality, by text or by voice. Yoggi is designed for supervised use: an adult completes the initial setup, an optional PIN protects the settings screen, the parent configures a daily message limit, reads the full conversation history and a free daily AI summary, and can receive a weekly email recap and immediate safety alerts by email. A parent account is optional: your child can use every feature without one, and an account is only needed for the emails and to keep the child's creations when changing phones.
+Yoggi is a conversational AI assistant built specifically for children aged 3 to 15, available on iOS and Android. The child talks to "Yoggi," an AI with a warm personality, by text or by voice. The parent chooses a feminine (default) or masculine voice. Yoggi is designed for supervised use: an adult completes the initial setup, an optional PIN protects the settings screen, the parent configures a daily message limit, reads the full conversation history and a free daily AI summary, and can receive a weekly email recap and immediate safety alerts by email. A parent account is optional: your child can use every feature without one, and an account is only needed for the emails and to keep the child's creations when changing phones.
 
 Yoggi is friendly, but it is not a companion app: it never simulates friendship or a relationship. It positions itself as a safety-first, utility-first alternative to general-purpose AI chatbots (like ChatGPT or Gemini) and to AI companion apps (like Character.AI) that were not purpose-built for children.
 
@@ -18,10 +18,11 @@ Yoggi is friendly, but it is not a companion app: it never simulates friendship 
 - **Free tier (US figures, here and in every free quota below; the free offer and prices vary by country):** 30 AI messages for life (a cumulative lifetime cap, not per day or per month), at most 15 per day so the free messages last several days.
 - **Premium tier:** an in-app subscription (managed via RevenueCat) that removes the free message cap permanently, and raises the daily limits on voice calls, AI images, and bedtime stories. Real-time safety alerts, daily AI insights, and the weekly email recap are included on the free tier too, at no reduced level compared to premium.
 - **US Premium prices:** iOS $3.99/week, $6.99/month, $59.99/year; Android $3.39/week, $6.49/month, $55.49/year. The free offer and prices vary by country.
-- **Daily message limit:** independent of the tier, every account has a configurable daily limit set by the parent, from 10 to 100 messages per day in steps of 10 (default 50), resetting each day in the child's local timezone. This limit does not lift the 30-message lifetime cap on the free tier.
+- **Daily message limit:** independent of the tier, every account has a daily limit set by the parent, from 10 to 100 messages per day in steps of 10 (default 50), never above 15 on the free tier, resetting each day in the child's local timezone. This limit does not lift the 30-message lifetime cap on the free tier.
 - **Voice call quota:** 2 cumulative minutes for life on the free tier, 10 minutes per day on premium. Independent of the text message quotas.
 - **AI image quota:** 5 images for life on the free tier, 15 images per day on premium. Independent of the other quotas; only images that actually generate successfully count against it.
 - **Bedtime story quota:** 1 story for life on the free tier (up to 5 minutes), 1 story per day on premium (up to 15 minutes). Independent of the other quotas.
+- **Song quota:** 1 short song for life on the free tier; on premium, 1 long or 2 short songs per day. Independent of the other quotas; only songs that are actually created count.
 
 ## Platforms
 
@@ -31,12 +32,12 @@ Yoggi is friendly, but it is not a companion app: it never simulates friendship 
 
 ## How the AI behaves
 
-- **Personality:** "Yoggi," a warm, feminine-presenting AI. If a child asks whether Yoggi is an AI, it answers honestly.
+- **Personality:** "Yoggi," a warm AI, feminine by default or masculine, depending on the voice the parent chooses. If a child asks whether Yoggi is an AI, it answers honestly.
 - **Age adaptation:** answers are calibrated by age band: short, very simple answers for younger children, progressively longer and more developed answers for older ones. Vocabulary, sentence length, and tone all shift automatically based on the child's profile.
 - **Language:** every response is generated in the language the parent configured, out of 41 supported languages: English, Spanish, French, German, Italian, Portuguese (Portugal and Brazil), Dutch, Polish, Ukrainian, Russian, Czech, Slovak, Hungarian, Romanian, Bulgarian, Croatian, Serbian, Slovenian, Greek, Turkish, Swedish, Danish, Norwegian, Finnish, Estonian, Latvian, Lithuanian, Arabic, Hebrew, Hindi, Bengali, Japanese, Korean, Chinese (Simplified and Traditional), Thai, Vietnamese, Indonesian, Malay, and Swahili. The app also auto-detects the device's system language during setup.
 - **Safety rules:** built into the model's core instructions for every response: no violence, sexual content, drug references, or other age-inappropriate topics. Yoggi refuses gently and redirects the conversation rather than returning a blunt rejection.
-- **Personalization without compromising safety:** parents can set a child's favorite topics (interests) to give the AI conversation starters, and can flag family-specific sensitive topics (grief, separation, illness, and others) so the AI treats them with extra care if the child brings them up. Neither setting ever overrides the baseline safety rules, and Yoggi never introduces a sensitive topic on its own.
-- **Memory:** the AI has full context of the current day's conversation (a "session" is one conversation per child per calendar day), but no memory beyond that day: context resets at midnight in the child's timezone.
+- **Personalization without compromising safety:** Yoggi picks up the child's interests from their conversations, and parents can flag family-specific sensitive topics (grief, separation, illness, and others) so the AI treats them with extra care if the child brings them up. This never overrides the baseline safety rules, and Yoggi never introduces a sensitive topic on its own.
+- **Memory:** the AI has full context of the current day's conversation (a "session" is one conversation per child per calendar day), plus a short summary of past days, rewritten daily. That summary keeps light facts such as favorite topics and games, leaves out distress, conflict and family difficulties, and can be erased or turned off by the parent.
 - **Free Play vs. Learning Mode:** a parent-only setting, chosen and changed anytime from settings (the child never sees or controls it). In Free Play, Yoggi chats about anything the child brings up (games, stories, curiosity of the moment) and can teach things along the way without ever forcing it; this is Yoggi's original, default behavior. In Learning Mode, Yoggi always steers conversations back toward reflection and discovery, never purely recreational, while keeping the same warm tone. Age adaptation and baseline safety rules apply identically in both modes, and the setting applies to both text chat and real-time voice calls.
 
 ## Voice interaction
@@ -48,7 +49,7 @@ Children who cannot yet read or write fluently can use Yoggi entirely by voice: 
 In addition to voice input inside text chat, Yoggi has a dedicated real-time voice call mode, opened with a phone-icon button on the home screen and inside conversations. It's a live, continuous two-way audio exchange (the child speaks, Yoggi replies out loud) with no text displayed on screen at all, on a dedicated call screen with a single button to hang up.
 
 - **Quota:** separate from text messages and images: 2 cumulative minutes for life on the free tier, 10 minutes per day on premium. The paywall appears once the quota is reached, in place of the call.
-- **Safety:** after the call ends, the exchanged content is analyzed for safety using the same mechanism as text messages (see "Real-time safety alerts" below), with the same consequences: an immediate email to the parent for an urgent alert, a badge in the history for a warning.
+- **Safety:** after the call ends, the exchanged content is analyzed for safety using the same mechanism as text messages (see "Real-time safety alerts" below), with the same consequences: an immediate email to the parent for an urgent alert (if a parent account exists), a badge in the history for a warning.
 - **Parent visibility:** the call appears in the read-only history as a conversation item, with its duration and, if relevant, a safety badge. The full transcript is viewable only by the parent; the child sees that the call happened in their own feed but cannot reopen or replay its content.
 - **Behavior:** the Free Play / Learning Mode setting applies to real-time voice calls exactly as it does to text chat.
 
@@ -73,6 +74,15 @@ Yoggi can tell a full bedtime story out loud, narrated in the same voice used el
 - **Playback:** continues if the phone is locked or the screen turns off, with play/pause and skip-back-10-seconds controls available directly from the lock screen and control center.
 - **Library:** every story the child has had told is saved in a dedicated library ("My Stories"), with a title, a neutral summary that doesn't reveal the ending, and its duration.
 - **Quota:** separate from text messages, voice calls, and images: 1 story for life on the free tier (up to 5 minutes), 1 new story per day on premium (up to 15 minutes).
+
+## Songs
+
+- **What it is:** the child turns their own idea into a real song, with music and singing, then can listen again and share it.
+- **How it works:** the child picks or says what the song is about, chooses a style of music and a short or long version. Before anything is created, a separate step checks that the request suits the child's age and gently redirects it if not.
+- **Safety:** a famous character, a brand or a celebrity becomes the child's own invented character. The child's first name appears in the song only if the child gives it.
+- **Library:** every song stays in the child's own list ("My songs").
+- **Quota:** 1 short song for life on the free tier; on premium, 1 long or 2 short songs per day.
+- **Parental control:** songs can be switched off in the settings.
 
 ## Photos, games, creations and trophies
 
@@ -103,8 +113,8 @@ This classification is produced by the same AI call that generates the reply to 
 - Optional 4-digit PIN, stored securely on the device, to lock the settings screen against the child.
 - Configurable daily message limit (10–100, steps of 10).
 - Toggle for the weekly email recap.
-- Editable child profile (name, age, language) and interests, editable at any time from settings.
-- Per-feature switches (voice calls, photos, bedtime stories, Guess the Word): a feature switched off disappears entirely from the child's app.
+- Child profile (name, age, language), editable at any time from settings.
+- Per-feature switches (voice calls, photos, bedtime stories, songs, Guess the Word): a feature switched off disappears entirely from the child's app.
 - Sensitive topics list, parent-only, never shown during onboarding.
 - Read-only conversation history with safety-alert badges.
 
